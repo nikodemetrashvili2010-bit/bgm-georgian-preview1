@@ -47,7 +47,7 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 ### ლაბორატორიები
 
-file-ები იმავე ადგილებზეა, სადაც basics-graphics-music, მაგრამ აქ მხოლოდ თარგმნილი file-ები და თითოეული ლაბორატორიის პატარა სკრიპტებია, საერთო სკრიპტების, დაფების file-ებისა და საერთო კოდის გარეშე. ამიტომ ლაბორატორიები მხოლოდ basics-graphics-music-ის შიგნით ეშვება. ეს ბრძანებები ამ repository-ის folder-ში გაუშვით:
+ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა თითოეული ლაბორატორიის გასაშვები სკრიპტებიც. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან საერთო კოდი, საერთო სკრიპტები და დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
 
 ```bash
 git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
