@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (all of `labs/1_basics` so far).
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` and `labs/2_graphics`).
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -14,6 +14,19 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [labs/1_basics/1_09_hex_counter](./labs/1_basics/1_09_hex_counter/) - lab 1.09, the same way
 * [labs/1_basics/1_10_snail_fsm](./labs/1_basics/1_10_snail_fsm/) - lab 1.10, the same way
 
+### Graphics labs
+
+* [2.1 — Rectangle, ellipse and parabola](./labs/2_graphics/2_1_rectangle_ellipse_parabola/)
+* [2.2 — Moving shapes](./labs/2_graphics/2_2_rectangle_ellipse_parabola_moving/)
+* [2.3 — Color stripes](./labs/2_graphics/2_3_color_stripes/)
+* [2.4 — Game](./labs/2_graphics/2_4_game/)
+* [2.5 — 2× game, variant 1](./labs/2_graphics/2_5_game_2x_variant_1/)
+* [2.6 — 2× game, variant 2](./labs/2_graphics/2_6_game_2x_variant_2/)
+* [2.7 — Game shrink 2](./labs/2_graphics/2_7_game_shrink_2/)
+* [2.8 — Basics and graphics crash course](./labs/2_graphics/2_8_crash_course_basics_and_graphics/)
+* [2.9 — Pong](./labs/2_graphics/2_9_pong/)
+* [2.10 — Color shapes and functions](./labs/2_graphics/2_10_color_shapes_and_functions/)
+
 ## Labs
 
 The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
@@ -25,13 +38,13 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`cp` puts the Georgian files over the English ones at the same paths. For the other labs use their folder name in the `cd` line, for example `1_02_mux`. To run the lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
+`cp` puts the Georgian files over the English ones at the same paths. For a graphics lab, use its full path in the `cd` command, for example `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. To run the lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
 
 ---
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ჯერჯერობით მთლიანი `labs/1_basics`).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics` და `labs/2_graphics`).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -45,6 +58,19 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [labs/1_basics/1_09_hex_counter](./labs/1_basics/1_09_hex_counter/) - ლაბორატორია 1.09, იმავენაირად
 * [labs/1_basics/1_10_snail_fsm](./labs/1_basics/1_10_snail_fsm/) - ლაბორატორია 1.10, იმავენაირად
 
+### გრაფიკის ლაბორატორიები
+
+* [2.1 — მართკუთხედი, ელიფსი და პარაბოლა](./labs/2_graphics/2_1_rectangle_ellipse_parabola/)
+* [2.2 — მოძრავი ფიგურები](./labs/2_graphics/2_2_rectangle_ellipse_parabola_moving/)
+* [2.3 — ფერადი ზოლები](./labs/2_graphics/2_3_color_stripes/)
+* [2.4 — თამაში](./labs/2_graphics/2_4_game/)
+* [2.5 — თამაში 2× — პირველი ვარიანტი](./labs/2_graphics/2_5_game_2x_variant_1/)
+* [2.6 — თამაში 2× — მეორე ვარიანტი](./labs/2_graphics/2_6_game_2x_variant_2/)
+* [2.7 — თამაშის შემცირებული ვარიანტი](./labs/2_graphics/2_7_game_shrink_2/)
+* [2.8 — საფუძვლებისა და გრაფიკის მოკლე კურსი](./labs/2_graphics/2_8_crash_course_basics_and_graphics/)
+* [2.9 — Pong](./labs/2_graphics/2_9_pong/)
+* [2.10 — ფერადი ფიგურები და ფუნქციები](./labs/2_graphics/2_10_color_shapes_and_functions/)
+
 ### ლაბორატორიები
 
 ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა თითოეული ლაბორატორიის გასაშვები სკრიპტებიც. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან საერთო კოდი, საერთო სკრიპტები და დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
@@ -56,4 +82,4 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`cp` ქართულ file-ებს ინგლისურების ნაცვლად იმავე ადგილებზე ჩადებს. სხვა ლაბორატორიებისთვის `cd` ხაზში მათი folder-ის სახელი დაწერეთ, მაგალითად `1_02_mux`. ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.
+`cp` ქართულ file-ებს ინგლისურების ნაცვლად იმავე ადგილებზე ჩადებს. გრაფიკის ლაბორატორიისთვის `cd` ბრძანებაში მიუთითეთ შესაბამისი folder-ის გზა, მაგალითად `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.

@@ -43,6 +43,19 @@ FPGA-ს ხშირად იყენებენ იქ, სადაც ს
 * [ლაბორატორია 1.09: hex მთვლელი](./labs/1_basics/1_09_hex_counter/)
 * [ლაბორატორია 1.10: snail FSM](./labs/1_basics/1_10_snail_fsm/)
 
+გრაფიკის ლაბორატორიები:
+
+* [2.1 — მართკუთხედი, ელიფსი და პარაბოლა](./labs/2_graphics/2_1_rectangle_ellipse_parabola/)
+* [2.2 — მოძრავი ფიგურები](./labs/2_graphics/2_2_rectangle_ellipse_parabola_moving/)
+* [2.3 — ფერადი ზოლები](./labs/2_graphics/2_3_color_stripes/)
+* [2.4 — თამაში](./labs/2_graphics/2_4_game/)
+* [2.5 — თამაში 2× — პირველი ვარიანტი](./labs/2_graphics/2_5_game_2x_variant_1/)
+* [2.6 — თამაში 2× — მეორე ვარიანტი](./labs/2_graphics/2_6_game_2x_variant_2/)
+* [2.7 — თამაშის შემცირებული ვარიანტი](./labs/2_graphics/2_7_game_shrink_2/)
+* [2.8 — საფუძვლებისა და გრაფიკის მოკლე კურსი](./labs/2_graphics/2_8_crash_course_basics_and_graphics/)
+* [2.9 — Pong](./labs/2_graphics/2_9_pong/)
+* [2.10 — ფერადი ფიგურები და ფუნქციები](./labs/2_graphics/2_10_color_shapes_and_functions/)
+
 ## პირველი გამართვა
 
 1. მიჰყევით ინსტრუქციას [Windows](#windows)-ისთვის, [Linux](#linux)-ისთვის ან [macOS](#macos)-ისთვის და მოამზადეთ გარემო.
