@@ -100,9 +100,9 @@ module game_sprite_display
 
     //------------------------------------------------------------------------
 
-    // აქ ვვარაუდობთ, რომ SPRITE_WIDTH == 8 და ERGB_WIDTH == 4.
+    // აქ ვვარაუდობთ, რომ SPRITE_WIDTH == 8 და ERGB_WIDTH == 4
     // TODO: აქ გამოვიყენოთ უფრო ზოგადი mux-ი, რომელსაც
-    // სინთეზის ყველა ხელსაწყო სწორად დაამუშავებს.
+    // სინთეზის ყველა ხელსაწყო კარგად ამუშავებს
 
     wire [2:0] row_index    = y_pixel_minus_sprite [2:0];
     wire [2:0] column_index = x_pixel_minus_sprite [2:0];

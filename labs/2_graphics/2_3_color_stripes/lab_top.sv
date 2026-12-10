@@ -93,7 +93,7 @@ module lab_top
         green_4 = '0;
         blue_4  = '0;
 
-        // როცა wrapper-ში display_on მზად იქნება, ეს შემოწმება ამოიღეთ.
+        // ეს უნდა ამოვიღოთ, როცა wrapper-ში display_on-ს დავასრულებთ
         if (x < screen_width && y < screen_height)
         begin
 

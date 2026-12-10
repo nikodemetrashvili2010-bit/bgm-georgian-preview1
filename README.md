@@ -48,15 +48,15 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
-* [labs/1_basics/1_02_mux](./labs/1_basics/1_02_mux/) - ლაბორატორია 1.02, იმავენაირად
-* [labs/1_basics/1_03_decoder](./labs/1_basics/1_03_decoder/) - ლაბორატორია 1.03, იმავენაირად
-* [labs/1_basics/1_04_priority_encoder](./labs/1_basics/1_04_priority_encoder/) - ლაბორატორია 1.04, იმავენაირად
-* [labs/1_basics/1_05_7seven_segment_letter](./labs/1_basics/1_05_7seven_segment_letter/) - ლაბორატორია 1.05, იმავენაირად
-* [labs/1_basics/1_06_binary_counter](./labs/1_basics/1_06_binary_counter/) - ლაბორატორია 1.06, იმავენაირად
-* [labs/1_basics/1_07_shift_register](./labs/1_basics/1_07_shift_register/) - ლაბორატორია 1.07, იმავენაირად
-* [labs/1_basics/1_08_7segment_word](./labs/1_basics/1_08_7segment_word/) - ლაბორატორია 1.08, იმავენაირად
-* [labs/1_basics/1_09_hex_counter](./labs/1_basics/1_09_hex_counter/) - ლაბორატორია 1.09, იმავენაირად
-* [labs/1_basics/1_10_snail_fsm](./labs/1_basics/1_10_snail_fsm/) - ლაბორატორია 1.10, იმავენაირად
+* [labs/1_basics/1_02_mux](./labs/1_basics/1_02_mux/) - ლაბორატორია 1.02, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_03_decoder](./labs/1_basics/1_03_decoder/) - ლაბორატორია 1.03, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_04_priority_encoder](./labs/1_basics/1_04_priority_encoder/) - ლაბორატორია 1.04, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_05_7seven_segment_letter](./labs/1_basics/1_05_7seven_segment_letter/) - ლაბორატორია 1.05, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_06_binary_counter](./labs/1_basics/1_06_binary_counter/) - ლაბორატორია 1.06, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_07_shift_register](./labs/1_basics/1_07_shift_register/) - ლაბორატორია 1.07, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_08_7segment_word](./labs/1_basics/1_08_7segment_word/) - ლაბორატორია 1.08, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_09_hex_counter](./labs/1_basics/1_09_hex_counter/) - ლაბორატორია 1.09, ასევე ქართული კომენტარებით
+* [labs/1_basics/1_10_snail_fsm](./labs/1_basics/1_10_snail_fsm/) - ლაბორატორია 1.10, ასევე ქართული კომენტარებით
 
 ### გრაფიკის ლაბორატორიები
 

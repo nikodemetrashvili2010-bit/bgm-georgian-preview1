@@ -1,9 +1,9 @@
 /*
  * თამაში Pong — ავტორი Allen Baker (botbakery.net)
  * 
- * როცა დაფაზე რამდენიმე ღილაკია, მარცხენა ჩოგანს key[w_key - 2] ზემოთ ამოძრავებს, key[w_key - 1] კი ქვემოთ.
- * მარჯვენა ჩოგანს key[0] ზემოთ ამოძრავებს, key[1] კი ქვემოთ.
- * ერთღილაკიან დაფაზე ორივე ჩოგანი ერთად მოძრაობს: დაჭერისას ქვემოთ, აშვებისას ზემოთ.
+ * მართვა:
+ * მოთამაშე 1 (მარცხენა): key [w_key - 1] = ქვემოთ, key [w_key - 2] = ზემოთ
+ * მოთამაშე 2 (მარჯვენა): key [1] = ქვემოთ, key [0] = ზემოთ
  */
 
 `include "config.svh"
@@ -223,10 +223,10 @@ module lab_top
             ball_x_offset <= get_ball_x_offset(ball_x_offset);
             ball_y_offset <= get_ball_y_offset(ball_y_offset);
 
-        // ბურთის მოძრაობა და შეჯახებები
+        // ბურთის ურთიერთქმედება
             if ((ball_x_offset >= (lcd_width - ball_width)) || !ball_x_offset)
             begin
-        // როცა ბურთი გვერდით კიდეს აღწევს, ბურთი და ორივე ჩოგანი საწყის პოზიციებს უბრუნდება.
+        // ანგარიში
             p1_offset <= player_init_offset;
             p2_offset <= player_init_offset;
             ball_x_offset <= ball_x_init;
@@ -236,12 +236,12 @@ module lab_top
             end
             if (ball_y_offset >= (lcd_height - ball_height))
             begin
-        // ბურთი ქვედა კიდიდან აისხლიტება.
+        // ბურთი ქვედა კიდიდან აისხლიტება
             ball_y_fwd <= 0;
             end
             if ((ball_y_offset + 1) < ball_height)
             begin
-          // ბურთი ზედა კიდიდან აისხლიტება.
+          // ბურთი ზედა კიდიდან აისხლიტება
             ball_y_fwd <= 1;
             end
             if (((ball_x_offset + ball_width + 1) >= p2_left_bound) &&
@@ -250,7 +250,7 @@ module lab_top
             ((ball_y_offset >= (p2_offset + p2_upper_bound)) && // შეხება ბურთის ზედა კიდით
              (ball_y_offset <= (p2_offset + p2_upper_bound)))))
             begin
-        // ბურთი მეორე მოთამაშის ჩოგნიდან აისხლიტება.
+        // ბურთი მეორე მოთამაშის ჩოგნიდან აისხლიტება
             ball_x_fwd <= 0;
             end
             if (((ball_x_offset - 1) <= p1_right_bound) &&
@@ -259,7 +259,7 @@ module lab_top
             ((ball_y_offset >= (p1_offset + p1_upper_bound)) && // შეხება ბურთის ზედა კიდით
              (ball_y_offset <= (p1_offset + p1_upper_bound)))))
             begin
-        // ბურთი პირველი მოთამაშის ჩოგნიდან აისხლიტება.
+        // ბურთი პირველი მოთამაშის ჩოგნიდან აისხლიტება
             ball_x_fwd <= 1;
             end
         end

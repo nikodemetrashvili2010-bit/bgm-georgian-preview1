@@ -5,8 +5,8 @@ module game_sprite_top
     parameter SPRITE_WIDTH  = 8,
               SPRITE_HEIGHT = 8,
 
-              DX_WIDTH      = 2,  // X ღერძზე სიჩქარისთვის გამოყოფილი ბიტების რაოდენობა
-              DY_WIDTH      = 2,  // Y ღერძზე სიჩქარისთვის გამოყოფილი ბიტების რაოდენობა
+              DX_WIDTH      = 2,  // X სიჩქარის ბიტების რაოდენობა
+              DY_WIDTH      = 2,  // Y სიჩქარის ბიტების რაოდენობა
 
               ROW_0         = 32'h000cc000,
               ROW_1         = 32'h000cc000,

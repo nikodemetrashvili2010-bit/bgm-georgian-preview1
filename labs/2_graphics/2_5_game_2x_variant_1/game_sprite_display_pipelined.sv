@@ -158,8 +158,8 @@ module game_sprite_display_pipelined
 
     //------------------------------------------------------------------------
 
-    // აქ ვვარაუდობთ, რომ SPRITE_WIDTH == 8 და ERGB_WIDTH == 4.
-    // TODO: აქ გამოვიყენოთ უფრო ზოგადი mux-ი, რომელსაც სინთეზის ყველა ხელსაწყო სწორად დაამუშავებს.
+    // აქ ვვარაუდობთ, რომ SPRITE_WIDTH == 8 და ERGB_WIDTH == 4
+    // TODO: აქ გამოვიყენოთ უფრო ზოგადი mux-ი, რომელსაც სინთეზის ყველა ხელსაწყო კარგად ამუშავებს
 
     wire [3:0] row_index    = reg_y_pixel_minus_sprite [3:0];
     wire [3:0] column_index = reg_x_pixel_minus_sprite [3:0];

@@ -2,7 +2,7 @@
 
 /*
 
-მდგომარეობის 6-ბიტიანი კოდი:
+6-ბიტიანი მდგომარეობა:
 
 START -> AIM
 
@@ -124,7 +124,7 @@ module game_master_fsm_3_special_style_signals_from_state
 
     always_comb
     begin
-        n_state = 6'bx;  // სიმულაციაში X გამართვისას გვეხმარება. სინთეზის დროს ის „don't care“ მნიშვნელობას აღნიშნავს.
+        n_state = 6'bx;  // გამართვისთვის, სინთეზისთვის კი ეს "don't care" დირექტივაა
 
         case (state)
 

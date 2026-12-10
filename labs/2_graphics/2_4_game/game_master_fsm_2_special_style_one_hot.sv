@@ -27,7 +27,7 @@ module game_master_fsm_2_special_style_one_hot
     input      end_of_game_timer_running
 );
 
-    // მდგომარეობების one-hot კოდირება
+    // one-hot კოდირებით
 
     localparam STATE_START  = 0,
                STATE_AIM    = 1,
@@ -134,8 +134,8 @@ module game_master_fsm_2_special_style_one_hot
 
         state [STATE_END]:
         begin
-            // TODO: გასარკვევია, რატომ მოწმდება შეჯახება ამ მდგომარეობაში
-            // და რატომ არ მოწმდება წინა მდგომარეობაში.
+            // TODO: გასარკვევია, რატომ არის აქ საჭირო შეჯახების შემოწმება
+            // და არა წინა მდგომარეობაში
 
             if (collision)
                 d_game_won = 1'b1;

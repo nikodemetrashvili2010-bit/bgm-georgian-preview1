@@ -78,7 +78,7 @@ module lab_top
             assign in = key [2:0];
         else if (w_sw >= 3)          // დაფა, რომელსაც მინიმუმ 3 გადამრთველი აქვს
             assign in = sw  [2:0];
-        else if (w_key + w_sw >= 3)  // ღილაკები და გადამრთველები ჯამში მინიმუმ 3-ია
+        else if (w_key + w_sw >= 3)  // დაფა, რომელსაც ჯამში მინიმუმ 3 ღილაკი და გადამრთველი აქვს
             assign in = 3' ({ key, sw });
         else if (w_key >= 2)         // დაფა, რომელსაც მინიმუმ 2 ღილაკი აქვს
             assign in = { key [0], key [1:0] };
@@ -114,27 +114,7 @@ module lab_top
 
     localparam w = 3;
 
-    `ifdef YOSYS
-
-        wire [w - 1:0] c;
-
-        genvar i;
-
-        generate
-            for (i = 0; i < w; i = i + 1) begin
-                if (i == 0)
-                    assign c [0] = 1'b1;
-                else
-                    assign c [i] = ~ in [i - 1] & c [i - 1];
-            end
-        endgenerate
-
-    `else
-
-        wire [w - 1:0] c = { ~ in [w - 2:0] & c [w - 2:0], 1'b1 };
-
-    `endif
-
+    wire [w - 1:0] c = { ~ in [w - 2:0] & c [w - 2:0], 1'b1 };
     wire [w - 1:0] g = in & c;
 
 
@@ -160,9 +140,9 @@ module lab_top
 
     // შენიშვნა მოძველებულ პრაქტიკაზე:
     //
-    // სანამ სინთეზის ხელსაწყოები SystemVerilog-ის "unique case"-ს
-    // მხარს დაუჭერდნენ,
-    // დიზაინერები ფსევდოკომენტარს "synopsys parallel_case" იყენებდნენ:
+    // სანამ სინთეზის ხელსაწყოები SystemVerilog-ის კონსტრუქციას "unique case"
+    // მხარს დაუჭერდნენ, დიზაინერები ფსევდოკომენტარს
+    // "synopsys parallel_case" იყენებდნენ:
     //
     // SystemVerilog : unique case (1'b1)
     // Verilog 2001  : case (1'b1)  // synopsys parallel_case
@@ -179,17 +159,13 @@ module lab_top
             begin
                 enc3 = 2' (i);
 
-                // რადგან არც Icarus და არც Yosys break-ს მხარს არ უჭერს,
-                // მას უბრალოდ ასე ვბაძავთ: i-ს ბოლო მნიშვნელობას ვანიჭებთ
+                // რადგან Icarus break-ს მხარს არ უჭერს, მას უბრალოდ
+                // ასე ვბაძავთ: i-ს ბოლო მნიშვნელობას ვანიჭებთ
 
                 `ifdef __ICARUS__
                      i = $bits (in);
                 `else
-                    `ifdef YOSYS
-                        i = $bits (in);
-                    `else
-                        break;
-                    `endif
+                    break;
                 `endif
             end
         end

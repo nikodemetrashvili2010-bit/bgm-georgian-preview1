@@ -7,7 +7,7 @@ module game_random
     output logic [15:0] random
 );
 
-    // ფსევდოშემთხვევით მიმდევრობას LFSR (Linear Feedback Shift Register) ქმნის.
+    // LFSR-ის (Linear Feedback Shift Register) გამოყენებით
 
     always_ff @ (posedge clk or posedge rst)
         if (rst)

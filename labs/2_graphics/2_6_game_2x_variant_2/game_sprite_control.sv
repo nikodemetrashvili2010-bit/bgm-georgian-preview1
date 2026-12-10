@@ -2,8 +2,8 @@
 
 module game_sprite_control
 #(
-    parameter DX_WIDTH      = 2,  // X ღერძზე სიჩქარისთვის გამოყოფილი ბიტების რაოდენობა
-              DY_WIDTH      = 2,  // Y ღერძზე სიჩქარისთვის გამოყოფილი ბიტების რაოდენობა
+    parameter DX_WIDTH      = 2,  // X სიჩქარის ბიტების რაოდენობა
+              DY_WIDTH      = 2,  // Y სიჩქარის ბიტების რაოდენობა
 
               screen_width  = 640,
               screen_height = 480,
@@ -61,7 +61,7 @@ module game_sprite_control
         end
         else if (sprite_enable_update && strobe_to_update_xy)
         begin
-            // შეკრებამდე dx-სა და dy-ს ნიშნის ბიტით ვაფართოებთ.
+            // შეკრება ნიშნით გაფართოებულ dx-თან და dy-თან
 
             x <= x + { { w_x - DX_WIDTH { dx [DX_WIDTH - 1] } }, dx };
             y <= y + { { w_y - DY_WIDTH { dy [DY_WIDTH - 1] } }, dy };
