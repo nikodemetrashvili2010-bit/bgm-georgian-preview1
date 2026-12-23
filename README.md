@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics`, `labs/2_graphics` and `labs/3_music`).
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` to `labs/4_microarchitecture`).
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -45,6 +45,38 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [3.11 — Microphone monitor](./labs/3_music/3_11_microphone_monitor/)
 * [3.12 — Acoustic locator](./labs/3_music/3_12_acoustic_locator/)
 
+### Microarchitecture labs
+
+* [4.1.1 — Pow 5 in a single cycle](./labs/4_microarchitecture/4_1_pipelines_1/4_1_1_pow5_single_cycle/)
+* [4.1.2 — Pow 5, pipelined](./labs/4_microarchitecture/4_1_pipelines_1/4_1_2_pow5_pipelined/)
+* [4.1.3 — Pow 5, pipelined with valid](./labs/4_microarchitecture/4_1_pipelines_1/4_1_3_pow5_pipelined_valid/)
+* [4.1.4 — Solution of 4.1.3](./labs/4_microarchitecture/4_1_pipelines_1/4_1_4_pow5_pipelined_valid_solution/)
+* [4.1.5 — Filter](./labs/4_microarchitecture/4_1_pipelines_1/4_1_5_filter/)
+* [4.1.6 — Systolic filter](./labs/4_microarchitecture/4_1_pipelines_1/4_1_6_filter_syst/)
+* [4.1.7 — Systolic array](./labs/4_microarchitecture/4_1_pipelines_1/4_1_7_syst_array_ws/)
+* [4.2.1 — Start with a shift register](./labs/4_microarchitecture/4_2_fifo/4_2_1_start_with_shift_register/)
+* [4.2.2 — Ring buffer with a single pointer, functional view](./labs/4_microarchitecture/4_2_fifo/4_2_2_ring_buffer_with_single_pointer_saves_power_view_1_functional/)
+* [4.2.3 — Ring buffer with a single pointer, data layout view](./labs/4_microarchitecture/4_2_fifo/4_2_3_ring_buffer_with_single_pointer_view_2_data_layout/)
+* [4.2.4 — Flip-flop FIFO with a counter, functional view](./labs/4_microarchitecture/4_2_fifo/4_2_4_flip_flop_fifo_with_counter_view_1_functional/)
+* [4.2.5 — Optimized flip-flop FIFO, data layout view](./labs/4_microarchitecture/4_2_fifo/4_2_5_optimized_ff_fifo_view_2_data_layout/)
+* [4.2.6 — FIFO, interface only](./labs/4_microarchitecture/4_2_fifo/4_2_6_fifo_view_3_interface_only/)
+* [4.2.7 — FIFO wrapped in valid/ready](./labs/4_microarchitecture/4_2_fifo/4_2_7_ff_fifo_wrapped_in_valid_ready/)
+* [4.2.8 — FIFO with registered empty/full, wrapped in valid/ready](./labs/4_microarchitecture/4_2_fifo/4_2_8_ff_fifo_with_reg_empty_full_wrapped_in_valid_ready/)
+* [4.2.9 — A + B using wrapped FIFOs](./labs/4_microarchitecture/4_2_fifo/4_2_9_a_plus_b_using_wrapped_fifos/)
+* [4.2.9 — A + B using wrapped FIFOs, benchmark](./labs/4_microarchitecture/4_2_fifo/4_2_9_a_plus_b_using_wrapped_fifos_benchmark/)
+* [4.2.10 — Gearbox 1 to 2](./labs/4_microarchitecture/4_2_fifo/4_2_10_gearbox_1_to_2/)
+* [4.2.11 — Gearbox 2 to 1](./labs/4_microarchitecture/4_2_fifo/4_2_11_gearbox_2_to_1/)
+* [4.2.12 — Multi-push multi-pop FIFO](./labs/4_microarchitecture/4_2_fifo/4_2_12_multi_push_multi_pop_fifo/)
+* [4.3.1 — Pow 5 in a single cycle, with flow control](./labs/4_microarchitecture/4_3_pipelines_2/4_3_1_pow_5_single_cycle/)
+* [4.3.2 — Pow 5, pipelined with flow control](./labs/4_microarchitecture/4_3_pipelines_2/4_3_2_pow_5_pipelined/)
+* [4.3.3 — Pow 5, pipelined without flow control](./labs/4_microarchitecture/4_3_pipelines_2/4_3_3_pow_5_pipelined_without_flow_control/)
+* [4.3.4 — Pow 5, pipelined with a credit counter](./labs/4_microarchitecture/4_3_pipelines_2/4_3_4_pow_5_pipelined_with_credit_counter/)
+* [4.4.1 — Round-robin arbiter](./labs/4_microarchitecture/4_4_arbitration/4_4_1_round_robin_arbiter/)
+* [4.4.2 — Round-robin arbiter from 2 FIFOs](./labs/4_microarchitecture/4_4_arbitration/4_4_2_round_robin_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [4.4.3 — Fixed priority arbiter from 2 FIFOs](./labs/4_microarchitecture/4_4_arbitration/4_4_3_fixed_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [4.4.4 — No-starvation priority arbiter from 2 FIFOs](./labs/4_microarchitecture/4_4_arbitration/4_4_4_no_starvation_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [5.5.1 — Linked list controller](./labs/4_microarchitecture/5_5_linked_list_controller/5_5_1_linked_list_controller_fetching_next_from_constant_array/)
+
 ## Labs
 
 The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
@@ -62,7 +94,7 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`, `labs/2_graphics` და `labs/3_music`).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`-დან `labs/4_microarchitecture`-მდე).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -106,6 +138,38 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [3.10 — სპექტრის ანალიზატორი](./labs/3_music/3_10_spectrum_analyzer/)
 * [3.11 — მიკროფონის მონიტორი](./labs/3_music/3_11_microphone_monitor/)
 * [3.12 — აკუსტიკური ლოკატორი](./labs/3_music/3_12_acoustic_locator/)
+
+### მიკროარქიტექტურის ლაბორატორიები
+
+* [4.1.1 — pow 5 ერთ ციკლში](./labs/4_microarchitecture/4_1_pipelines_1/4_1_1_pow5_single_cycle/)
+* [4.1.2 — pow 5 pipeline-ით](./labs/4_microarchitecture/4_1_pipelines_1/4_1_2_pow5_pipelined/)
+* [4.1.3 — pow 5 pipeline-ითა და valid-ით](./labs/4_microarchitecture/4_1_pipelines_1/4_1_3_pow5_pipelined_valid/)
+* [4.1.4 — 4.1.3-ის ამოხსნა](./labs/4_microarchitecture/4_1_pipelines_1/4_1_4_pow5_pipelined_valid_solution/)
+* [4.1.5 — ფილტრი](./labs/4_microarchitecture/4_1_pipelines_1/4_1_5_filter/)
+* [4.1.6 — systolic ფილტრი](./labs/4_microarchitecture/4_1_pipelines_1/4_1_6_filter_syst/)
+* [4.1.7 — systolic array](./labs/4_microarchitecture/4_1_pipelines_1/4_1_7_syst_array_ws/)
+* [4.2.1 — დავიწყოთ shift register-ით](./labs/4_microarchitecture/4_2_fifo/4_2_1_start_with_shift_register/)
+* [4.2.2 — ring buffer-ი ერთი pointer-ით, როგორ მუშაობს](./labs/4_microarchitecture/4_2_fifo/4_2_2_ring_buffer_with_single_pointer_saves_power_view_1_functional/)
+* [4.2.3 — ring buffer-ი ერთი pointer-ით, როგორ არის განლაგებული მონაცემები](./labs/4_microarchitecture/4_2_fifo/4_2_3_ring_buffer_with_single_pointer_view_2_data_layout/)
+* [4.2.4 — flip-flop FIFO მთვლელით, როგორ მუშაობს](./labs/4_microarchitecture/4_2_fifo/4_2_4_flip_flop_fifo_with_counter_view_1_functional/)
+* [4.2.5 — ოპტიმიზებული flip-flop FIFO, როგორ არის განლაგებული მონაცემები](./labs/4_microarchitecture/4_2_fifo/4_2_5_optimized_ff_fifo_view_2_data_layout/)
+* [4.2.6 — FIFO, მხოლოდ ინტერფეისი](./labs/4_microarchitecture/4_2_fifo/4_2_6_fifo_view_3_interface_only/)
+* [4.2.7 — FIFO valid/ready-ით](./labs/4_microarchitecture/4_2_fifo/4_2_7_ff_fifo_wrapped_in_valid_ready/)
+* [4.2.8 — FIFO valid/ready-ით, empty და full რეგისტრებიდან](./labs/4_microarchitecture/4_2_fifo/4_2_8_ff_fifo_with_reg_empty_full_wrapped_in_valid_ready/)
+* [4.2.9 — a + b FIFO-ებით](./labs/4_microarchitecture/4_2_fifo/4_2_9_a_plus_b_using_wrapped_fifos/)
+* [4.2.9 — a + b FIFO-ებით, benchmark](./labs/4_microarchitecture/4_2_fifo/4_2_9_a_plus_b_using_wrapped_fifos_benchmark/)
+* [4.2.10 — gearbox-ი 1-დან 2-ზე](./labs/4_microarchitecture/4_2_fifo/4_2_10_gearbox_1_to_2/)
+* [4.2.11 — gearbox-ი 2-დან 1-ზე](./labs/4_microarchitecture/4_2_fifo/4_2_11_gearbox_2_to_1/)
+* [4.2.12 — FIFO, რომელსაც ერთ ციკლში რამდენიმე push-ი და pop-ი შეუძლია](./labs/4_microarchitecture/4_2_fifo/4_2_12_multi_push_multi_pop_fifo/)
+* [4.3.1 — pow 5 ერთ ციკლში, flow control-ით](./labs/4_microarchitecture/4_3_pipelines_2/4_3_1_pow_5_single_cycle/)
+* [4.3.2 — pow 5 pipeline-ით, flow control-ით](./labs/4_microarchitecture/4_3_pipelines_2/4_3_2_pow_5_pipelined/)
+* [4.3.3 — pow 5 pipeline-ით, flow control-ის გარეშე](./labs/4_microarchitecture/4_3_pipelines_2/4_3_3_pow_5_pipelined_without_flow_control/)
+* [4.3.4 — pow 5 pipeline-ით და კრედიტების მთვლელით](./labs/4_microarchitecture/4_3_pipelines_2/4_3_4_pow_5_pipelined_with_credit_counter/)
+* [4.4.1 — round-robin arbiter-ი](./labs/4_microarchitecture/4_4_arbitration/4_4_1_round_robin_arbiter/)
+* [4.4.2 — round-robin arbiter-ი 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_2_round_robin_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [4.4.3 — fixed priority arbiter-ი 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_3_fixed_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [4.4.4 — priority arbiter-ი starvation-ის გარეშე, 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_4_no_starvation_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
+* [5.5.1 — linked list controller-ი](./labs/4_microarchitecture/5_5_linked_list_controller/5_5_1_linked_list_controller_fetching_next_from_constant_array/)
 
 ### ლაბორატორიები
 
