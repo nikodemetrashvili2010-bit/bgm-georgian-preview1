@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` and `labs/2_graphics`).
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics`, `labs/2_graphics` and `labs/3_music`).
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -27,6 +27,24 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [2.9 — Pong](./labs/2_graphics/2_9_pong/)
 * [2.10 — Color shapes and functions](./labs/2_graphics/2_10_color_shapes_and_functions/)
 
+### Music labs
+
+* [3.0 — Oscilloscope](./labs/3_music/3_0_oscilloscope/)
+* [3.1 — Note recognizer](./labs/3_music/3_1_note_recognizer/)
+* [3.1 — Note recognizer for Tang Nano 20K](./labs/3_music/3_1_note_recognizer_tang_nano_20k/)
+* [3.2 — Melody recognizer](./labs/3_music/3_2_melody_recognizer/)
+* [3.3 — Note synthesizer](./labs/3_music/3_3_note_synthesizer/)
+* [3.4 — Music player](./labs/3_music/3_4_music_player/)
+* [3.5 — Echo](./labs/3_music/3_5_echo/)
+* [3.5 — Synth (five labs)](./labs/3_music/3_5_synth/)
+* [3.6 — Answer with a scale](./labs/3_music/3_6_answer_with_scale/)
+* [3.7 — Waveform generator, with tables](./labs/3_music/3_7_waveform_generator/)
+* [3.8 — Waveform generator, without tables](./labs/3_music/3_8_waveform_generator/)
+* [3.9 — Distance](./labs/3_music/3_9_distance/)
+* [3.10 — Spectrum analyzer](./labs/3_music/3_10_spectrum_analyzer/)
+* [3.11 — Microphone monitor](./labs/3_music/3_11_microphone_monitor/)
+* [3.12 — Acoustic locator](./labs/3_music/3_12_acoustic_locator/)
+
 ## Labs
 
 The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
@@ -44,7 +62,7 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics` და `labs/2_graphics`).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`, `labs/2_graphics` და `labs/3_music`).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -70,6 +88,24 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [2.8 — საფუძვლებისა და გრაფიკის მოკლე კურსი](./labs/2_graphics/2_8_crash_course_basics_and_graphics/)
 * [2.9 — Pong](./labs/2_graphics/2_9_pong/)
 * [2.10 — ფერადი ფიგურები და ფუნქციები](./labs/2_graphics/2_10_color_shapes_and_functions/)
+
+### მუსიკის ლაბორატორიები
+
+* [3.0 — ოსცილოსკოპი](./labs/3_music/3_0_oscilloscope/)
+* [3.1 — ნოტის ამოცნობა](./labs/3_music/3_1_note_recognizer/)
+* [3.1 — ნოტის ამოცნობა Tang Nano 20K-სთვის](./labs/3_music/3_1_note_recognizer_tang_nano_20k/)
+* [3.2 — მელოდიის ამოცნობა](./labs/3_music/3_2_melody_recognizer/)
+* [3.3 — ნოტის სინთეზატორი](./labs/3_music/3_3_note_synthesizer/)
+* [3.4 — მუსიკის დაკვრა](./labs/3_music/3_4_music_player/)
+* [3.5 — ექო](./labs/3_music/3_5_echo/)
+* [3.5 — სინთეზატორი (ხუთი ლაბორატორია)](./labs/3_music/3_5_synth/)
+* [3.6 — პასუხი გამით](./labs/3_music/3_6_answer_with_scale/)
+* [3.7 — სიგნალის გენერატორი ცხრილებით](./labs/3_music/3_7_waveform_generator/)
+* [3.8 — სიგნალის გენერატორი ცხრილების გარეშე](./labs/3_music/3_8_waveform_generator/)
+* [3.9 — მანძილი](./labs/3_music/3_9_distance/)
+* [3.10 — სპექტრის ანალიზატორი](./labs/3_music/3_10_spectrum_analyzer/)
+* [3.11 — მიკროფონის მონიტორი](./labs/3_music/3_11_microphone_monitor/)
+* [3.12 — აკუსტიკური ლოკატორი](./labs/3_music/3_12_acoustic_locator/)
 
 ### ლაბორატორიები
 

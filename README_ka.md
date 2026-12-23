@@ -56,6 +56,24 @@ FPGA-ს ხშირად იყენებენ იქ, სადაც ს
 * [2.9 — Pong](./labs/2_graphics/2_9_pong/)
 * [2.10 — ფერადი ფიგურები და ფუნქციები](./labs/2_graphics/2_10_color_shapes_and_functions/)
 
+მუსიკის ლაბორატორიები:
+
+* [3.0 — ოსცილოსკოპი](./labs/3_music/3_0_oscilloscope/)
+* [3.1 — ნოტის ამოცნობა](./labs/3_music/3_1_note_recognizer/)
+* [3.1 — ნოტის ამოცნობა Tang Nano 20K-სთვის](./labs/3_music/3_1_note_recognizer_tang_nano_20k/)
+* [3.2 — მელოდიის ამოცნობა](./labs/3_music/3_2_melody_recognizer/)
+* [3.3 — ნოტის სინთეზატორი](./labs/3_music/3_3_note_synthesizer/)
+* [3.4 — მუსიკის დაკვრა](./labs/3_music/3_4_music_player/)
+* [3.5 — ექო](./labs/3_music/3_5_echo/)
+* [3.5 — სინთეზატორი (ხუთი ლაბორატორია)](./labs/3_music/3_5_synth/)
+* [3.6 — პასუხი გამით](./labs/3_music/3_6_answer_with_scale/)
+* [3.7 — სიგნალის გენერატორი ცხრილებით](./labs/3_music/3_7_waveform_generator/)
+* [3.8 — სიგნალის გენერატორი ცხრილების გარეშე](./labs/3_music/3_8_waveform_generator/)
+* [3.9 — მანძილი](./labs/3_music/3_9_distance/)
+* [3.10 — სპექტრის ანალიზატორი](./labs/3_music/3_10_spectrum_analyzer/)
+* [3.11 — მიკროფონის მონიტორი](./labs/3_music/3_11_microphone_monitor/)
+* [3.12 — აკუსტიკური ლოკატორი](./labs/3_music/3_12_acoustic_locator/)
+
 ## პირველი გამართვა
 
 1. მიჰყევით ინსტრუქციას [Windows](#windows)-ისთვის, [Linux](#linux)-ისთვის ან [macOS](#macos)-ისთვის და მოამზადეთ გარემო.
