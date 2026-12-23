@@ -33,7 +33,7 @@ module audio_saw_inv(
   assign freq_ofl = ~freq_counter_ff[FREQ_CNT_WIDTH-1] & freq_msb_dly_ff;
 
 
-  // ხერხისებრი სიგნალის შექმნა
+  // sawtooth სიგნალის შექმნა
   logic [7:0] saw_inv_ff;
 
   always_ff @(posedge clk_i or posedge rst_i) begin
