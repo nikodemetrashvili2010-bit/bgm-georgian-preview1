@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` to `labs/5_cpu`).
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress. It covers the labs and the setup docs.
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -90,13 +90,53 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [5.8 — Simple pipelined CPU](./labs/5_cpu/5_8_flat/)
 * [Programs in C and assembly for these CPUs](./labs/5_cpu/program/)
 
+### Misc labs
+
+* [6.1 — Geiger-Muller radiation counter](./labs/6_misc/6_1_geiger_muller_radiation_counter/)
+* [6.1 — Geiger-Muller radiation counter on Tang Nano 9K](./labs/6_misc/6_1_geiger_muller_radiation_counter_on_tang_nano_9k/)
+* [6.2 — Ambient light sensor](./labs/6_misc/6_2_ambient_light_sensor/)
+* [6.3 — CORDIC](./labs/6_misc/6_3_cordic/)
+
+### Homework
+
+* [7.1 — Serial adder using logic operations only](./labs/7_homework/7_1_serial_adder_using_logic_operations_only/)
+* [7.2 — Round-robin arbiter with 2 requests](./labs/7_homework/7_2_round_robin_arbiter_with_2_requests/)
+
+### Unfinished and experimental labs
+
+* [CDC-6600-style scoreboard](./labs/8_unfinished/5_2_cdc_6600_style_scoreboard/)
+* [8.1 — UART](./labs/8_unfinished/8_1_uart/)
+* [8.2 — Round-robin arbiter from 2 FIFOs](./labs/8_unfinished/8_2_round_robin_arbiter_from_2_fifos/)
+* [8.3 — JK experiment](./labs/8_unfinished/8_3_jk_experiment/)
+* [99.01 — Camera](./labs/99_experimental/99_01_camera/)
+* [99.02 — TM1638 test](./labs/99_experimental/99_02_tm1638_test/)
+* [99.03 — YRV with an SD card](./labs/99_experimental/99_03_yrv_sd/)
+* [99.04 — Questa](./labs/99_experimental/99_04_questa/)
+
+### Workshop labs
+
+* [Verilog Meetup in Los Angeles, 2024](./labs/9_events/2024_08_31_meetup_in_la/)
+* [Maker Faire, 2024](./labs/9_events/2024_10_18_maker_faire/)
+* [Tijuana workshop, 2025](./labs/9_events/2025_02_21_tijuana/)
+* [Tijuana workshop, solutions](./labs/9_events/2025_02_21_tijuana_solutions/)
+
+### Setup docs
+
+* [Git cheat sheet](./git_cheat_sheet.md)
+* [Beginner's guide](./docs/beginner-s-guide-to-basics-graphics-music.md)
+* [Gowin EDA](./docs/GowinEDA.md)
+* [Intel Quartus](./docs/IntelQuartus.md)
+* [Yosys](./docs/Yosys.md)
+* [Vivado](./docs/vivado_installation_guide/readme.md)
+* [QEMU and GDB](./docs/qemu.md)
+
 ## Labs
 
-The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
+The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and the rest of the common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
 
 ```bash
 git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-cp -r labs README_ka.md ../basics-graphics-music/
+cp -r labs docs git_cheat_sheet.md README_ka.md ../basics-graphics-music/
 cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
@@ -107,7 +147,7 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`-დან `labs/5_cpu`-მდე).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია ლაბორატორიები და ინსტრუქციები).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -197,13 +237,53 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [5.8 — მარტივი CPU pipeline-ით](./labs/5_cpu/5_8_flat/)
 * [C და assembly პროგრამები ამ CPU-ებისთვის](./labs/5_cpu/program/)
 
+### სხვადასხვა
+
+* [6.1 — Geiger-Muller რადიაციის მთვლელი](./labs/6_misc/6_1_geiger_muller_radiation_counter/)
+* [6.1 — Geiger-Muller რადიაციის მთვლელი Tang Nano 9K-ზე](./labs/6_misc/6_1_geiger_muller_radiation_counter_on_tang_nano_9k/)
+* [6.2 — განათების სენსორი](./labs/6_misc/6_2_ambient_light_sensor/)
+* [6.3 — CORDIC](./labs/6_misc/6_3_cordic/)
+
+### საშინაო დავალება
+
+* [7.1 — serial adder-ი მხოლოდ ლოგიკური ოპერაციებით](./labs/7_homework/7_1_serial_adder_using_logic_operations_only/)
+* [7.2 — round-robin arbiter-ი 2 request-ით](./labs/7_homework/7_2_round_robin_arbiter_with_2_requests/)
+
+### დაუსრულებელი და ექსპერიმენტული ლაბორატორიები
+
+* [CDC-6600-ის სტილის scoreboard-ი](./labs/8_unfinished/5_2_cdc_6600_style_scoreboard/)
+* [8.1 — UART](./labs/8_unfinished/8_1_uart/)
+* [8.2 — round-robin arbiter-ი 2 FIFO-დან](./labs/8_unfinished/8_2_round_robin_arbiter_from_2_fifos/)
+* [8.3 — JK ექსპერიმენტი](./labs/8_unfinished/8_3_jk_experiment/)
+* [99.01 — კამერა](./labs/99_experimental/99_01_camera/)
+* [99.02 — TM1638-ის ტესტი](./labs/99_experimental/99_02_tm1638_test/)
+* [99.03 — YRV და SD ბარათი](./labs/99_experimental/99_03_yrv_sd/)
+* [99.04 — Questa](./labs/99_experimental/99_04_questa/)
+
+### ღონისძიებების ლაბორატორიები
+
+* [Verilog Meetup, ლოს-ანჯელესი, 2024](./labs/9_events/2024_08_31_meetup_in_la/)
+* [Maker Faire, 2024](./labs/9_events/2024_10_18_maker_faire/)
+* [ტიხუანა, 2025](./labs/9_events/2025_02_21_tijuana/)
+* [ტიხუანა, ამოხსნები](./labs/9_events/2025_02_21_tijuana_solutions/)
+
+### ინსტრუქციები
+
+* [Git-ის cheat sheet](./git_cheat_sheet.md)
+* [basics-graphics-music დამწყებებისთვის](./docs/beginner-s-guide-to-basics-graphics-music.md)
+* [Gowin EDA](./docs/GowinEDA.md)
+* [Intel Quartus](./docs/IntelQuartus.md)
+* [Yosys](./docs/Yosys.md)
+* [Vivado](./docs/vivado_installation_guide/readme.md)
+* [QEMU და GDB](./docs/qemu.md)
+
 ### ლაბორატორიები
 
 ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა თითოეული ლაბორატორიის გასაშვები სკრიპტებიც. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან საერთო კოდი, საერთო სკრიპტები და დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
 
 ```bash
 git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-cp -r labs README_ka.md ../basics-graphics-music/
+cp -r labs docs git_cheat_sheet.md README_ka.md ../basics-graphics-music/
 cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
