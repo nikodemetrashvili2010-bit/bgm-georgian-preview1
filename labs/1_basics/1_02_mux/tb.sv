@@ -97,7 +97,7 @@ module tb;
             $dumpvars;
         `endif
 
-        // ამომწურავი პირდაპირი ტესტირება, იგივე brute force ტესტირება
+        // ყველა ვარიანტის შემოწმება, იგივე brute force ტესტირება
 
         for (int isel = 0; isel <= 1; isel ++)
         for (int ia   = 0; ia   <= 1; ia   ++)

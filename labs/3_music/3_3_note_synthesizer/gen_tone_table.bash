@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set -Eeuo pipefail  # მნიშვნელობის ნახვას შეძლებთ scripts/README.md-ში
+set -Eeuo pipefail  # ახსნა ნახეთ scripts/README.md-ში
 
 PY3=python3
 $PY3 --version &> /dev/null || PY3=python

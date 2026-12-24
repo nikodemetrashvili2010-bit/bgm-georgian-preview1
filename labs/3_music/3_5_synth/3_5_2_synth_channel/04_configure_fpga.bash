@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set -Eeuo pipefail  # მნიშვნელობის ნახვას შეძლებთ scripts/README.md-ში
+set -Eeuo pipefail  # ახსნა ნახეთ scripts/README.md-ში
 
 script=$(basename "$0")
 source_script=${script/\.bash/.source_bash}
