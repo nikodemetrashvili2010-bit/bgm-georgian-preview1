@@ -149,6 +149,14 @@ CPU ლაბორატორიები:
 * [ტიხუანა, 2025](./labs/9_events/2025_02_21_tijuana/)
 * [ტიხუანა, ამოხსნები](./labs/9_events/2025_02_21_tijuana_solutions/)
 
+hackathon-ისა და წიგნის სავარჯიშოები:
+
+* [hackathon-ის სავარჯიშოები](./hackathon/problems/)
+* [hackathon-ის ამოხსნები](./hackathon/solutions/)
+* [hackathon-ის სავარჯიშოები 800x480 ეკრანისთვის](./hackathon_screen_800/problems/)
+* [hackathon-ის ამოხსნები 800x480 ეკრანისთვის](./hackathon_screen_800/solutions/)
+* [წიგნის სავარჯიშოები](./book/)
+
 ინსტრუქციები:
 
 * [Git-ის cheat sheet](./git_cheat_sheet.md)
@@ -158,6 +166,9 @@ CPU ლაბორატორიები:
 * [Yosys](./docs/Yosys.md)
 * [Vivado](./docs/vivado_installation_guide/readme.md)
 * [QEMU და GDB](./docs/qemu.md)
+* [FPGA დაფების ცხრილი](./boards/README.md)
+* [შენიშვნები bash სკრიპტებზე](./scripts/README.md)
+* [როგორ პოულობს სკრიპტი toolchain-ს](./scripts/steps/README.md)
 
 ## პირველი გამართვა
 

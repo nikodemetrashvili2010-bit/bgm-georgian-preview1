@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress. It covers the labs and the setup docs.
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress. It covers the labs, the hackathon and book exercises, the shared code and scripts, and the setup docs.
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -120,6 +120,14 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [Tijuana workshop, 2025](./labs/9_events/2025_02_21_tijuana/)
 * [Tijuana workshop, solutions](./labs/9_events/2025_02_21_tijuana_solutions/)
 
+### Hackathon and book exercises
+
+* [Hackathon problems](./hackathon/problems/)
+* [Hackathon solutions](./hackathon/solutions/)
+* [Hackathon problems for an 800x480 screen](./hackathon_screen_800/problems/)
+* [Hackathon solutions for an 800x480 screen](./hackathon_screen_800/solutions/)
+* [Exercises for the book](./book/)
+
 ### Setup docs
 
 * [Git cheat sheet](./git_cheat_sheet.md)
@@ -129,25 +137,29 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [Yosys](./docs/Yosys.md)
 * [Vivado](./docs/vivado_installation_guide/readme.md)
 * [QEMU and GDB](./docs/qemu.md)
+* [FPGA boards table](./boards/README.md)
+* [Notes on the bash scripts](./scripts/README.md)
+* [How the scripts find the toolchains](./scripts/steps/README.md)
 
 ## Labs
 
-The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and the rest of the common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
+The files are at the same paths as in basics-graphics-music, but this repo doesn't have the board files and a few other parts of the project. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
 
 ```bash
 git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-cp -r labs docs git_cheat_sheet.md README_ka.md ../basics-graphics-music/
+git -C ../basics-graphics-music checkout -q 5a5a338f6ac6e7a01ad7ef889544a530fd86998a
+cp -r labs hackathon hackathon_screen_800 book peripherals scripts boards docs *.bash git_cheat_sheet.md README_ka.md ../basics-graphics-music/
 cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`cp` puts the Georgian files over the English ones at the same paths. For a graphics lab, use its full path in the `cd` command, for example `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. To run the lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
+`git checkout` picks the version this translation was made from. `cp` puts the Georgian files over the English ones at the same paths. For a graphics lab, use its full path in the `cd` command, for example `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. To run the lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
 
 ---
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია ლაბორატორიები და ინსტრუქციები).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია ლაბორატორიები, hackathon-ისა და წიგნის სავარჯიშოები, საერთო კოდი, სკრიპტები და ინსტრუქციები).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -267,6 +279,14 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [ტიხუანა, 2025](./labs/9_events/2025_02_21_tijuana/)
 * [ტიხუანა, ამოხსნები](./labs/9_events/2025_02_21_tijuana_solutions/)
 
+### hackathon-ისა და წიგნის სავარჯიშოები
+
+* [hackathon-ის სავარჯიშოები](./hackathon/problems/)
+* [hackathon-ის ამოხსნები](./hackathon/solutions/)
+* [hackathon-ის სავარჯიშოები 800x480 ეკრანისთვის](./hackathon_screen_800/problems/)
+* [hackathon-ის ამოხსნები 800x480 ეკრანისთვის](./hackathon_screen_800/solutions/)
+* [წიგნის სავარჯიშოები](./book/)
+
 ### ინსტრუქციები
 
 * [Git-ის cheat sheet](./git_cheat_sheet.md)
@@ -276,16 +296,20 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [Yosys](./docs/Yosys.md)
 * [Vivado](./docs/vivado_installation_guide/readme.md)
 * [QEMU და GDB](./docs/qemu.md)
+* [FPGA დაფების ცხრილი](./boards/README.md)
+* [შენიშვნები bash სკრიპტებზე](./scripts/README.md)
+* [როგორ პოულობს სკრიპტი toolchain-ს](./scripts/steps/README.md)
 
 ### ლაბორატორიები
 
-ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა თითოეული ლაბორატორიის გასაშვები სკრიპტებიც. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან საერთო კოდი, საერთო სკრიპტები და დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
+ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა გასაშვები სკრიპტები და საერთო კოდი. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
 
 ```bash
 git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-cp -r labs docs git_cheat_sheet.md README_ka.md ../basics-graphics-music/
+git -C ../basics-graphics-music checkout -q 5a5a338f6ac6e7a01ad7ef889544a530fd86998a
+cp -r labs hackathon hackathon_screen_800 book peripherals scripts boards docs *.bash git_cheat_sheet.md README_ka.md ../basics-graphics-music/
 cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`cp` ქართულ file-ებს ინგლისურების ნაცვლად იმავე ადგილებზე ჩადებს. გრაფიკის ლაბორატორიისთვის `cd` ბრძანებაში მიუთითეთ შესაბამისი folder-ის გზა, მაგალითად `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.
+`git checkout` ირჩევს იმ ვერსიას, რომლიდანაც ეს თარგმანი გაკეთდა. `cp` ქართულ file-ებს ინგლისურების ნაცვლად იმავე ადგილებზე ჩადებს. გრაფიკის ლაბორატორიისთვის `cd` ბრძანებაში მიუთითეთ შესაბამისი folder-ის გზა, მაგალითად `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.
