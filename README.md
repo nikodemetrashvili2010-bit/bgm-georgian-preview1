@@ -1,6 +1,6 @@
 # basics-graphics-music in Georgian
 
-Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` to `labs/4_microarchitecture`).
+Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music) by Yuri Panchul, work in progress (`labs/1_basics` to `labs/5_cpu`).
 
 * [README_ka.md](./README_ka.md) - the main README in Georgian
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - lab 1.01 with Georgian comments
@@ -77,6 +77,19 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [4.4.4 — No-starvation priority arbiter from 2 FIFOs](./labs/4_microarchitecture/4_4_arbitration/4_4_4_no_starvation_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
 * [5.5.1 — Linked list controller](./labs/4_microarchitecture/5_5_linked_list_controller/5_5_1_linked_list_controller_fetching_next_from_constant_array/)
 
+### CPU labs
+
+* [5.1 — schoolRISCV](./labs/5_cpu/5_1_schoolriscv/)
+* [5.2 — schoolRISCV with an instruction cache](./labs/5_cpu/5_2_schoolriscv_cache/)
+* [5.3 — PicoRV32](./labs/5_cpu/5_3_picorv32/)
+* [5.4 — YRV](./labs/5_cpu/5_4_yrv/)
+* [5.4.1 — YRV plus SystemRDL](./labs/5_cpu/5_4_1_yrv_plus_systemrdl/)
+* [5.5 — APS](./labs/5_cpu/5_5_aps/)
+* [5.6 — Harris & Harris single-cycle CPU](./labs/5_cpu/5_6_hh_single_cycle/)
+* [5.7 — Harris & Harris multi-cycle CPU](./labs/5_cpu/5_7_hh_multi_cycle/)
+* [5.8 — Simple pipelined CPU](./labs/5_cpu/5_8_flat/)
+* [Programs in C and assembly for these CPUs](./labs/5_cpu/program/)
+
 ## Labs
 
 The files are at the same paths as in basics-graphics-music, but this repo has only the translated files and each lab's small wrapper scripts, not the shared scripts, board files and common code. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
@@ -94,7 +107,7 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 
 ## ქართულად
 
-ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`-დან `labs/4_microarchitecture`-მდე).
+ეს არის იური პანჩულის [basics-graphics-music](https://github.com/yuri-panchul/basics-graphics-music)-ის ქართული თარგმანი (მუშაობა გრძელდება, ამ ეტაპზე თარგმნილია `labs/1_basics`-დან `labs/5_cpu`-მდე).
 
 * [README_ka.md](./README_ka.md) - მთავარი README ქართულად
 * [labs/1_basics/1_01_and_or_not_xor_de_morgan](./labs/1_basics/1_01_and_or_not_xor_de_morgan/) - ლაბორატორია 1.01 ქართული კომენტარებით
@@ -170,6 +183,19 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [4.4.3 — fixed priority arbiter-ი 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_3_fixed_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
 * [4.4.4 — priority arbiter-ი starvation-ის გარეშე, 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_4_no_starvation_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
 * [5.5.1 — linked list controller-ი](./labs/4_microarchitecture/5_5_linked_list_controller/5_5_1_linked_list_controller_fetching_next_from_constant_array/)
+
+### CPU ლაბორატორიები
+
+* [5.1 — schoolRISCV](./labs/5_cpu/5_1_schoolriscv/)
+* [5.2 — schoolRISCV ინსტრუქციების cache-ით](./labs/5_cpu/5_2_schoolriscv_cache/)
+* [5.3 — PicoRV32](./labs/5_cpu/5_3_picorv32/)
+* [5.4 — YRV](./labs/5_cpu/5_4_yrv/)
+* [5.4.1 — YRV და SystemRDL](./labs/5_cpu/5_4_1_yrv_plus_systemrdl/)
+* [5.5 — APS](./labs/5_cpu/5_5_aps/)
+* [5.6 — Harris & Harris-ის ერთციკლიანი CPU](./labs/5_cpu/5_6_hh_single_cycle/)
+* [5.7 — Harris & Harris-ის მრავალციკლიანი CPU](./labs/5_cpu/5_7_hh_multi_cycle/)
+* [5.8 — მარტივი CPU pipeline-ით](./labs/5_cpu/5_8_flat/)
+* [C და assembly პროგრამები ამ CPU-ებისთვის](./labs/5_cpu/program/)
 
 ### ლაბორატორიები
 

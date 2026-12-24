@@ -106,6 +106,19 @@ FPGA-ს ხშირად იყენებენ იქ, სადაც ს
 * [4.4.4 — priority arbiter-ი starvation-ის გარეშე, 2 FIFO-დან](./labs/4_microarchitecture/4_4_arbitration/4_4_4_no_starvation_priority_arbiter_from_2_fifos_wrapped_in_valid_ready/)
 * [5.5.1 — linked list controller-ი](./labs/4_microarchitecture/5_5_linked_list_controller/5_5_1_linked_list_controller_fetching_next_from_constant_array/)
 
+CPU ლაბორატორიები:
+
+* [5.1 — schoolRISCV](./labs/5_cpu/5_1_schoolriscv/)
+* [5.2 — schoolRISCV ინსტრუქციების cache-ით](./labs/5_cpu/5_2_schoolriscv_cache/)
+* [5.3 — PicoRV32](./labs/5_cpu/5_3_picorv32/)
+* [5.4 — YRV](./labs/5_cpu/5_4_yrv/)
+* [5.4.1 — YRV და SystemRDL](./labs/5_cpu/5_4_1_yrv_plus_systemrdl/)
+* [5.5 — APS](./labs/5_cpu/5_5_aps/)
+* [5.6 — Harris & Harris-ის ერთციკლიანი CPU](./labs/5_cpu/5_6_hh_single_cycle/)
+* [5.7 — Harris & Harris-ის მრავალციკლიანი CPU](./labs/5_cpu/5_7_hh_multi_cycle/)
+* [5.8 — მარტივი CPU pipeline-ით](./labs/5_cpu/5_8_flat/)
+* [C და assembly პროგრამები ამ CPU-ებისთვის](./labs/5_cpu/program/)
+
 ## პირველი გამართვა
 
 1. მიჰყევით ინსტრუქციას [Windows](#windows)-ისთვის, [Linux](#linux)-ისთვის ან [macOS](#macos)-ისთვის და მოამზადეთ გარემო.
