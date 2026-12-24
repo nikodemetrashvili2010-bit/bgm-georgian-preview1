@@ -140,23 +140,22 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [FPGA boards table](./boards/README.md)
 * [Tang Nano 20K board](./boards/tang_nano_20k_hdmi_tm1638/README.md)
 * [DE25-Nano board](./boards/de25_nano/README.md)
-* [HDMI on the ALINX AX7035B board](./boards/alinx_ax7035b_hdmi_by_codex/README.md)
 * [Notes on the bash scripts](./scripts/README.md)
 * [How the scripts find the toolchains](./scripts/steps/README.md)
 
 ## Labs
 
-The files are at the same paths as in basics-graphics-music, but this repo doesn't have the board files and a few other parts of the project. So the labs run only inside basics-graphics-music. Run this in the folder of this repo:
+This is a full copy of the project with Georgian comments and docs, so the labs run right away:
 
 ```bash
-git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-git -C ../basics-graphics-music checkout -q 5a5a338f6ac6e7a01ad7ef889544a530fd86998a
-cp -r labs hackathon hackathon_screen_800 book peripherals scripts boards docs *.bash git_cheat_sheet.md README_ka.md ../basics-graphics-music/
-cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
+git clone https://github.com/nikodemetrashvili2010-bit/bgm-georgian-preview1.git
+cd bgm-georgian-preview1/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`git checkout` picks the version this translation was made from. `cp` puts the Georgian files over the English ones at the same paths. For a graphics lab, use its full path in the `cd` command, for example `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. To run the lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
+To run a lab on a board, run `./06_choose_another_fpga_board.bash` once to pick your board, then `./03_synthesize_for_fpga.bash`.
+
+The files are at the same paths as in the original. The translation was made from version `5a5a338` of basics-graphics-music (22 December 2026). The license is [MIT](./LICENSE), the same as the original.
 
 ---
 
@@ -302,20 +301,19 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [FPGA დაფების ცხრილი](./boards/README.md)
 * [Tang Nano 20K დაფა](./boards/tang_nano_20k_hdmi_tm1638/README.md)
 * [DE25-Nano დაფა](./boards/de25_nano/README.md)
-* [ALINX AX7035B დაფის HDMI](./boards/alinx_ax7035b_hdmi_by_codex/README.md)
 * [შენიშვნები bash სკრიპტებზე](./scripts/README.md)
 * [როგორ პოულობს სკრიპტი toolchain-ს](./scripts/steps/README.md)
 
 ### ლაბორატორიები
 
-ამ repository-ში თარგმნილი file-ები იმავე folder-ებშია განლაგებული, როგორც ძირითად პროექტში. აქვეა გასაშვები სკრიპტები და საერთო კოდი. ლაბორატორიების გასაშვებად ძირითადი პროექტიდან დაფების file-ებიც დაგჭირდებათ. ქვემოთ მოცემული ბრძანებები ამ repository-ის folder-ში გაუშვით.
+ეს მთელი პროექტია ქართული კომენტარებითა და ინსტრუქციებით, ამიტომ ლაბორატორიები პირდაპირ აქედან ეშვება:
 
 ```bash
-git clone https://github.com/yuri-panchul/basics-graphics-music.git ../basics-graphics-music
-git -C ../basics-graphics-music checkout -q 5a5a338f6ac6e7a01ad7ef889544a530fd86998a
-cp -r labs hackathon hackathon_screen_800 book peripherals scripts boards docs *.bash git_cheat_sheet.md README_ka.md ../basics-graphics-music/
-cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
+git clone https://github.com/nikodemetrashvili2010-bit/bgm-georgian-preview1.git
+cd bgm-georgian-preview1/labs/1_basics/1_01_and_or_not_xor_de_morgan
 ./02_simulate_rtl.bash
 ```
 
-`git checkout` ირჩევს იმ ვერსიას, რომლიდანაც ეს თარგმანი გაკეთდა. `cp` ქართულ file-ებს ინგლისურების ნაცვლად იმავე ადგილებზე ჩადებს. გრაფიკის ლაბორატორიისთვის `cd` ბრძანებაში მიუთითეთ შესაბამისი folder-ის გზა, მაგალითად `../basics-graphics-music/labs/2_graphics/2_3_color_stripes`. ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.
+ლაბორატორიის დაფაზე გასაშვებად ჯერ ერთხელ აირჩიეთ დაფა `./06_choose_another_fpga_board.bash`-ით, მერე გაუშვით `./03_synthesize_for_fpga.bash`.
+
+file-ები იმავე folder-ებშია, როგორც ორიგინალში. თარგმანი გაკეთებულია basics-graphics-music-ის ვერსიიდან `5a5a338` (2026 წლის 22 დეკემბერი). ლიცენზია იგივეა, რაც ორიგინალს აქვს: [MIT](./LICENSE).

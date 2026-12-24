@@ -169,7 +169,6 @@ hackathon-ისა და წიგნის სავარჯიშოებ�
 * [FPGA დაფების ცხრილი](./boards/README.md)
 * [Tang Nano 20K დაფა](./boards/tang_nano_20k_hdmi_tm1638/README.md)
 * [DE25-Nano დაფა](./boards/de25_nano/README.md)
-* [ALINX AX7035B დაფის HDMI](./boards/alinx_ax7035b_hdmi_by_codex/README.md)
 * [შენიშვნები bash სკრიპტებზე](./scripts/README.md)
 * [როგორ პოულობს სკრიპტი toolchain-ს](./scripts/steps/README.md)
 
