@@ -54,7 +54,7 @@ module hackathon_top
         .q       ( led [2]    )
     );
 
-    //  იმპულსების გენერატორი, წამში 50-ჯერ
+    //  იმპულსების გენერატორი, წამში 1-ჯერ
 
     logic enable;
     strobe_gen # (.clk_mhz (27), .strobe_hz (1))

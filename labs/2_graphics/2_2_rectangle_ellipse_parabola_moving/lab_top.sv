@@ -72,7 +72,7 @@ module lab_top
 
     wire enable;
 
-    // strobe სიგნალის შექმნა წამში 10-ჯერ
+    // strobe სიგნალის შექმნა წამში 30-ჯერ
 
     strobe_gen
     # (.clk_mhz (clk_mhz), .strobe_hz (30))
