@@ -1,5 +1,5 @@
 /*
- * თამაში Pong — ავტორი Allen Baker (botbakery.net)
+ * თამაში Pong, ავტორი Allen Baker (botbakery.net)
  * 
  * მართვა:
  * მოთამაშე 1 (მარცხენა): key [w_key - 1] = ქვემოთ, key [w_key - 2] = ზემოთ

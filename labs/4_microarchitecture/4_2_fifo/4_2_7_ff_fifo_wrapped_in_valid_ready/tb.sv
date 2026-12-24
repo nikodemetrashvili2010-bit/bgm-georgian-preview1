@@ -135,7 +135,7 @@ module tb
 
         // END_SOLUTION
 
-        // TODO: upstream valid სწორად ჩამოწიეთ 0-ზე,
+        // TODO: upstream valid სწორად დააყენეთ 0-ზე,
         // მერე დაელოდეთ, სანამ FIFO დაიცლება
         // (ამისთვის 'down_valid' სიგნალი გამოგადგებათ).
         // START_SOLUTION
@@ -173,7 +173,7 @@ module tb
 
         // END_SOLUTION
 
-        // TODO: upstream valid ჩამოწიეთ 0-ზე
+        // TODO: upstream valid დააყენეთ 0-ზე
         // START_SOLUTION
 
         up_valid <= 1'b0;
@@ -211,7 +211,7 @@ module tb
 
         // END_SOLUTION
 
-        // TODO: downstream ready ჩამოწიეთ 0-ზე.
+        // TODO: downstream ready დააყენეთ 0-ზე.
         // START_SOLUTION
 
         down_ready <= 1'b0;

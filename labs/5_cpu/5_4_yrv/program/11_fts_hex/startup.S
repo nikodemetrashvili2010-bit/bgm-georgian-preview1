@@ -13,7 +13,7 @@
         j           __RST_BASE
 
 //----------------------------------------------------------------------------
-// NMI trap-ის, DBG-ის და DEX-ის handler-ები
+// NMI trap-ის, DBG-ს და DEX-ის handler-ები
 
         .section    .text.nmi_vec
         mret
@@ -45,7 +45,7 @@ _start:
 
         // TODO: შევამოწმოთ, რა მოხდება, თუ .option-ს ამოვიღებთ
         .option push     // ვინახავთ assembler-ის მიმდინარე option-ებს.
-        .option norelax  // linker relaxation-ს ვთიშავთ, რომ GP-ის დაყენებას არ შეეხოს.
+        .option norelax  // linker relaxation-ს ვთიშავთ, რომ GP-ს დაყენებას არ შეეხოს.
 
         la          gp, __global_pointer$
 
@@ -104,7 +104,7 @@ bss_clr_done:
         // C-ზე დაწერილ პროგრამას frame pointer-ი ჩვეულებრივ არ სჭირდება,
         // თუ debugger-ს არ იყენებთ.
         //
-        // option-ები ნახეთ GCC-ის დოკუმენტაციაში:
+        // option-ები ნახეთ GCC-ს დოკუმენტაციაში:
         // -g -O2/3 -fomit-frame-pointer -fno-omit-frame-pointer
 
         mv          fp, sp

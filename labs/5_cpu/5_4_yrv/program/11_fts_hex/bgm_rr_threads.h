@@ -18,8 +18,8 @@
 #define THREAD_CONTEXT_WORD_RESERVED_0   0  // x0-ის შენახვა არ გვჭირდება
 #define THREAD_CONTEXT_WORD_RA           1
 #define THREAD_CONTEXT_WORD_SP           2
-#define THREAD_CONTEXT_WORD_RESERVED_3   3  // gp-ის შენახვა არ გვჭირდება
-#define THREAD_CONTEXT_WORD_RESERVED_4   4  // tp-ის შენახვა არ გვჭირდება
+#define THREAD_CONTEXT_WORD_RESERVED_3   3  // gp-ს შენახვა არ გვჭირდება
+#define THREAD_CONTEXT_WORD_RESERVED_4   4  // tp-ს შენახვა არ გვჭირდება
 #define THREAD_CONTEXT_WORD_T0           5
 #define THREAD_CONTEXT_WORD_T1           6
 #define THREAD_CONTEXT_WORD_T2           7
@@ -57,7 +57,7 @@
 #define THREAD_CONTEXT_OFFSET_RA          ( WORD_SIZE * THREAD_CONTEXT_WORD_RA         )
 #define THREAD_CONTEXT_OFFSET_SP          ( WORD_SIZE * THREAD_CONTEXT_WORD_SP         )
 #define THREAD_CONTEXT_OFFSET_GP          ( WORD_SIZE * THREAD_CONTEXT_WORD_GP         )
-#define THREAD_CONTEXT_OFFSET_RESERVED_4  ( WORD_SIZE * THREAD_CONTEXT_WORD_RESERVED_4 )  // tp-ის შენახვა არ გვჭირდება
+#define THREAD_CONTEXT_OFFSET_RESERVED_4  ( WORD_SIZE * THREAD_CONTEXT_WORD_RESERVED_4 )  // tp-ს შენახვა არ გვჭირდება
 #define THREAD_CONTEXT_OFFSET_T0          ( WORD_SIZE * THREAD_CONTEXT_WORD_T0         )
 #define THREAD_CONTEXT_OFFSET_T1          ( WORD_SIZE * THREAD_CONTEXT_WORD_T1         )
 #define THREAD_CONTEXT_OFFSET_T2          ( WORD_SIZE * THREAD_CONTEXT_WORD_T2         )

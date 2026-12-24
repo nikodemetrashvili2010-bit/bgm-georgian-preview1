@@ -131,7 +131,7 @@ module lab_top
         8'b11101110 : mic_note = w_key' (  9 );  // A   //  |     |
         8'b11101111 : mic_note = w_key' ( 10 );  // A#  //   --d--  h
         8'b00111110 : mic_note = w_key' ( 11 );  // B
-        default     : mic_on   = 1'b0;           // ვერ ამოიცნო
+        default     : mic_on   = 1'b0;           // არ არის ამოცნობილი
         endcase
     end
 

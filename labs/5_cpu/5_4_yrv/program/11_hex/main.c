@@ -61,7 +61,7 @@ void display_digit(uint8_t anode_mask, uint8_t digit_value) {
     mmio.seven_seg.h.anode = anode_mask;
     mmio.seven_seg.h.hex = hex_code;
     
-    //SPI-ის დაყოვნებისთვის ან hex ეკრანის ანთებისთვის
+    //SPI-ს დაყოვნებისთვის ან hex ეკრანის ანთებისთვის
     for (volatile int delay = 0; delay < 100; delay++);
 }
 

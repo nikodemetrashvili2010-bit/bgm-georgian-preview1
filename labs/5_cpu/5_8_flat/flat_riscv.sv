@@ -220,7 +220,7 @@ module flat_riscv
     wire  [ 31 : 0 ] ALU_A1 = ( switch1 ) ? ALU_Result : data1;
     wire  [ 31 : 0 ] ALU_A2 = ( switch2 ) ? ALU_Result : data2;
 
-// ---- ტესტის სიგნალები - debug-ის შემდეგ წავშალოთ? -------
+// ---- ტესტის სიგნალები - გამართვის შემდეგ წავშალოთ? -------
     wire  [ 31: 0 ] TEST5  = regfile [5'h5];
     wire  [ 31: 0 ] TEST6  = regfile [5'h6];
     wire  [ 31: 0 ] TEST7  = regfile [5'h7];
