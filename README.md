@@ -138,6 +138,9 @@ Georgian translation of [basics-graphics-music](https://github.com/yuri-panchul/
 * [Vivado](./docs/vivado_installation_guide/readme.md)
 * [QEMU and GDB](./docs/qemu.md)
 * [FPGA boards table](./boards/README.md)
+* [Tang Nano 20K board](./boards/tang_nano_20k_hdmi_tm1638/README.md)
+* [DE25-Nano board](./boards/de25_nano/README.md)
+* [HDMI on the ALINX AX7035B board](./boards/alinx_ax7035b_hdmi_by_codex/README.md)
 * [Notes on the bash scripts](./scripts/README.md)
 * [How the scripts find the toolchains](./scripts/steps/README.md)
 
@@ -297,6 +300,9 @@ cd ../basics-graphics-music/labs/1_basics/1_01_and_or_not_xor_de_morgan
 * [Vivado](./docs/vivado_installation_guide/readme.md)
 * [QEMU და GDB](./docs/qemu.md)
 * [FPGA დაფების ცხრილი](./boards/README.md)
+* [Tang Nano 20K დაფა](./boards/tang_nano_20k_hdmi_tm1638/README.md)
+* [DE25-Nano დაფა](./boards/de25_nano/README.md)
+* [ALINX AX7035B დაფის HDMI](./boards/alinx_ax7035b_hdmi_by_codex/README.md)
 * [შენიშვნები bash სკრიპტებზე](./scripts/README.md)
 * [როგორ პოულობს სკრიპტი toolchain-ს](./scripts/steps/README.md)
 
