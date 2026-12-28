@@ -60,7 +60,7 @@ module tb;
         end
       end
       else
-        // როცა vld 0-ია, testbench-ი output-ს არ უყურებს
+        // როცა vld 0-ია, testbench-ი output-ს არ ამოწმებს
         $display ("vld %b, last %b, %b+%b=%b", vld, last, a, b, savl_sum);
     end
 

@@ -30,7 +30,7 @@ module inmp441_mic_i2s_receiver
 
     // SCK-ის სიხშირე არის clock-ის სიხშირის 1/(2*sck_clock_divisor).
     // INMP441-ს სჭირდება SCK 0.5-3.2 MHz და WS 7.8-50 KHz
-    // ჩვენ SCK-ს 3 MHz-ზე მეტს არ ვიღებთ, WS-ს კი 46.9 KHz-ზე მეტს
+    // ჩვენთან SCK მაქსიმუმ 3 MHz-ია, WS კი მაქსიმუმ 46.9 KHz
     // მაგალითად:
     //   clk 50 MHz -> 9 ციკლი -> sck 2.777 MHz, ws 43.4 KHz
     //   clk 27 MHz -> 5 ციკლი -> sck 2.7 MHz, ws 42.2 KHz

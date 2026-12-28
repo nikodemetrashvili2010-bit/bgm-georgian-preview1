@@ -45,7 +45,7 @@ module tb;
         logic result, expected;
         int n_muxes_to_check;
 
-        // Black-box-ის ტესტირება - output-ის შემოწმება
+        // Black-box ტესტირება - output-ის შემოწმება
 
         result   = led [0];
         expected = sel ? a : b;
@@ -72,7 +72,7 @@ module tb;
         end
 
         //--------------------------------------------------------------------
-        // White-box-ის ტესტირება - XMR-ის (external module reference) შემოწმება
+        // White-box ტესტირება - XMR-ის (external module reference) შემოწმება
 
         for (int i = 0; i < $bits (i_lab_top.all_muxes); i ++)
         begin
@@ -131,7 +131,7 @@ module tb;
              check (sel, a, b);
         end
 
-        // შემთხვევითი ტესტირება
+        // ტესტირება შემთხვევითი მნიშვნელობებით
 
         repeat (8)
         begin

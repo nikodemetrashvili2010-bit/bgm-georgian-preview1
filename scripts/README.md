@@ -32,7 +32,7 @@ PMOD-ებიდან suffix-ად მხოლოდ რამდენი�
 `nexys4` და `nexys4_ddr` ცალ-ცალკეა, ასევე `de0`, `de0_nano`,
 `de0_nano_soc`, `de1`/`de1_soc`, `de2`/`de2_115` და `omdazz`/`omdazz_epm570`.
 
-`zzz_postponed_and_retired` folder-ს მენიუ არ უყურებს. folder-ები,
+`zzz_postponed_and_retired` folder-ს მენიუ არ ითვალისწინებს. folder-ები,
 რომელთა სახელიც `_hackathon`-ით მთავრდება, მენიუში არ ჩანს, მაგრამ
 `hackathon_top.sv` მათ მენიუს გარეშეც ირჩევს.
 უკვე შენახული სწორი არჩევანი ისევ მუშაობს.

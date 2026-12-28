@@ -271,12 +271,12 @@ module lab_top
     //
     // 3.2.8 Machine Interrupt-Enable (mie)
     // Machine Local Interrupt-Enable ბიტები (MLIE, ბიტები 31-16)
-    // თითო Local interrupt-ს ცალკე რთავს.
+    // თითოეულ Local interrupt-ს ცალკე რთავს.
     // Local interrupt-ები სპეციალურად ამ დიზაინისთვის დაემატა.
     //
     // 3.2.9 Machine Interrupt-Pending (mip)
     // Machine Local Interrupt-Pending ბიტები (MLIP, ბიტები 31-16)
-    // თითო Local interrupt-ის მდგომარეობას აჩვენებს.
+    // თითოეული Local interrupt-ის მდგომარეობას აჩვენებს.
     //
     // 3.2.16 Machine Exception Cause (mcause)
     // Local interrupt-ს ვცნობთ mcause[31] interrupt ბიტით

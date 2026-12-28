@@ -88,7 +88,7 @@ module tb
         // up_vld ისევ 1'b1-ია;
         down_rdy <= 1'b1;
 
-        while (~ up_rdy)    // up_vld უნდა დავტოვოთ, სანამ up_rdy არ მოვა
+        while (~ up_rdy)    // up_vld 1 უნდა დარჩეს, სანამ up_rdy არ მოვა
             @ (posedge clk);
 
         up_vld <= 1'b0;     // up_vld ისევ 0 ხდება
@@ -111,7 +111,7 @@ module tb
 
         down_rdy <= 1'b1;
 
-        while (up_vld & ~ up_rdy)  // up_vld უნდა დავტოვოთ, სანამ up_rdy არ მოვა
+        while (up_vld & ~ up_rdy)  // up_vld 1 უნდა დარჩეს, სანამ up_rdy არ მოვა
             @ (posedge clk);
 
         up_vld <= 1'b0;

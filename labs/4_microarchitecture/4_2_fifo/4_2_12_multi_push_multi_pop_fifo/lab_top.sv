@@ -130,7 +130,7 @@ module lab_top
                           .push_data(in_data),
                           .pop(n_pop),
                           .pop_data(out_data),
-                          .can_push(),         // რამდენი ელემენტის push-ი შემიძლია
+                          .can_push(),         // რამდენი ელემენტის ჩაწერა (push) შემიძლია
                           .can_pop()
                          );
 

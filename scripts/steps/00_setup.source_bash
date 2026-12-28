@@ -414,7 +414,7 @@ choose_fpga_board ()
 
         variants=()
 
-        # !array[@] მასივის ინდექსებს იძლევა, რომ თითო ჯგუფი თავის folder-თან დარჩეს.
+        # !array[@] მასივის ინდექსებს იძლევა, რომ თითოეული ჯგუფი თავის folder-თან დარჩეს.
 
         for index in "${!configurations[@]}"
         do

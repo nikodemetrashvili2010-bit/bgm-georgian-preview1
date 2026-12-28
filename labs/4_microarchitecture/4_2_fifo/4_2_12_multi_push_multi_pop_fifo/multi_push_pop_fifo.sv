@@ -12,7 +12,7 @@ module multi_push_pop_fifo
   input  [n  - 1:0][w - 1:0]   push_data,
   input  [nw - 1:0]            pop,
   output [n  - 1:0][w - 1:0]   pop_data,
-  output [nw - 1:0]            can_push,  // რამდენი ელემენტის push-ი შემიძლია
+  output [nw - 1:0]            can_push,  // რამდენი ელემენტის ჩაწერა (push) შემიძლია
   output [nw - 1:0]            can_pop
 );
 

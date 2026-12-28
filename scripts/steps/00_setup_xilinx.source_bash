@@ -66,7 +66,7 @@ xilinx_sort_discovery ()
 #   <parent>/<vendor>/Vivado/<version>/bin
 #   <parent>/<vendor>/<version>/Vivado/bin
 #
-# არგუმენტები: მშობელი folder-ი, მერე მწარმოებლების სახელები. ბეჭდავს ვერსიას და path-ს.
+# არგუმენტები: ზედა folder-ი, მერე მწარმოებლების სახელები. ბეჭდავს ვერსიას და path-ს.
 
 xilinx_collect_vivado_candidates ()
 {
@@ -184,7 +184,7 @@ xilinx_setup_vivado ()
             # ## ბოლო ახალ ხაზამდე ყველაფერს შლის და ბოლო სტრიქონი რჩება.
             latest_version_dir=${sorted_candidates##*$'\n'}
 
-            # # პირველ tab-მდე ყველაფერს შლის და path-ი რჩება.
+            # # პირველ tab-ამდე ყველაფერს შლის და path-ი რჩება.
             latest_version_dir=${latest_version_dir#*$'\t'}
 
             export XILINX_VIVADO="$latest_version_dir"
@@ -196,7 +196,7 @@ xilinx_setup_vivado ()
 
                 while IFS= read -r candidate_record
                 do
-                    # # პირველ tab-მდე ყველაფერს, ანუ ვერსიას, შლის.
+                    # # პირველ tab-ამდე ყველაფერს, ანუ ვერსიას, შლის.
                     candidate_path=${candidate_record#*$'\t'}
 
                     # :+ მძიმეს მხოლოდ არაცარიელ სიას უმატებს, += ბოლოში path-ს ამატებს ბრჭყალებში.

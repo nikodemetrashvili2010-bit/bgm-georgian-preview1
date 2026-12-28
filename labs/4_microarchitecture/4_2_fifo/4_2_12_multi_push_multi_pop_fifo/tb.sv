@@ -17,7 +17,7 @@ module tb;
   logic  [n  - 1:0][w - 1:0] push_data;
   logic  [nw - 1:0]          pop;
   logic  [n  - 1:0][w - 1:0] pop_data;
-  logic  [nw - 1:0]          can_push;   // რამდენი ელემენტის push-ი შემიძლია
+  logic  [nw - 1:0]          can_push;   // რამდენი ელემენტის ჩაწერა (push) შემიძლია
   logic  [nw - 1:0]          can_pop;
 
 // ------- დამხმარე ცვლადები  ------------------------------------------

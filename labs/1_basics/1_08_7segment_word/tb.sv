@@ -72,7 +72,7 @@ module tb;
 
         for (int i = 0; i < 50; i ++)
         begin
-            // enable-ის ძალით დაყენება
+            // enable-ის დაყენება force-ით
 
             if (i == 20)
                 force i_lab_top.enable = 1'b1;

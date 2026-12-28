@@ -21,11 +21,11 @@ module hex_digits(
   input  logic [3:0] hex5_i,    // მე-5 ინდიკატორის ციფრი
   input  logic [3:0] hex6_i,    // მე-6 ინდიკატორის ციფრი
   input  logic [3:0] hex7_i,    // მე-7 ინდიკატორის ციფრი
-  input  logic [7:0] bitmask_i, // bit mask-ი, რომელიც თითო ინდიკატორს
+  input  logic [7:0] bitmask_i, // bit mask-ი, რომელიც თითოეულ ინდიკატორს
                                 // ცალკე რთავს და თიშავს
 
   output logic [6:0] hex_led_o, // სიგნალი, რომელიც ინდიკატორის
-                                // თითო LED-ს ცალკე მართავს
+                                // თითოეულ LED-ს ცალკე მართავს
   output logic [7:0] hex_sel_o  // სიგნალი, რომელიც აჩვენებს,
                                 // რომელ ინდიკატორზე გადის hex_led
 );

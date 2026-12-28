@@ -187,7 +187,7 @@ not_interrupt:
 switch_the_contexts:
 
         // ვამოწმებთ, ეს პირველი context switch-ი ხომ არ არის.
-        // პირველ context switch-მდე thread pointer-ი 0-ია.
+        // პირველ context switch-ამდე thread pointer-ი 0-ია.
 
         bne         tp, zero, advance_tp
 
@@ -269,7 +269,7 @@ tp_is_advanced:
         // და ვამზადებთ შემდეგი thread-ის program counter-ს,
         // რომ აღდგეს.
 
-        csrr        t0,   mepc    // program counter-ი interrupt-მდე
+        csrr        t0,   mepc    // program counter-ი interrupt-ამდე
         sw          t0,   THREAD_CONTEXT_OFFSET_PC     (t2)
 
 restore_context:

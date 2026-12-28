@@ -23,7 +23,7 @@ module note_freq_mem #(
 
     logic [15:0] freq_unshifted;
 
-    // freq-ის არჩევა shift-მდე
+    // freq-ის არჩევა shift-ამდე
     always_comb begin
       case ( note_sel_i )
         4'd0:    freq_unshifted = freq_c;

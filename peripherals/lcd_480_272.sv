@@ -25,7 +25,7 @@ module lcd_480_272
     output [8:0] y
 );
 
-    // ჰორიზონტალურად Hsync-მდე ვითვლით, მერე შემდეგი ხაზი იწყება.
+    // ჰორიზონტალურად Hsync-ამდე ვითვლით, მერე შემდეგი ხაზი იწყება.
 
     parameter       H_Pixel_Valid    = 16'd480;
     parameter       H_FrontPorch     = 16'd50;

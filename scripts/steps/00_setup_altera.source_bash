@@ -195,7 +195,7 @@ quartus_free_edition ()
 }
 
 # ჩიპს ბოლოს device-ების ბაზაში ვამოწმებთ, ძველი განახლებებისთვისაც.
-# რომელ ოჯახს რომელი ვერსია სჭირდება: https://www.altera.com/design/guidance/software/device-support
+# ჩიპების რომელ ოჯახს რომელი ვერსია სჭირდება: https://www.altera.com/design/guidance/software/device-support
 
 quartus_family_compatible ()
 {

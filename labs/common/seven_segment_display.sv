@@ -6,7 +6,7 @@ module seven_segment_display
 # (
     parameter w_digit   = 2,
     parameter clk_mhz   = 50,
-    parameter update_hz = 120  // 4 FIFO-ს ლაბორატორიისთვის ძალიან ცოტაა // ეს მნიშვნელობა ნორმალურია
+    parameter update_hz = 120  // FIFO-ს ლაბორატორიისთვის 4 ძალიან ცოტაა // ეს მნიშვნელობა ნორმალურია
 )
 (
     input  clk,
